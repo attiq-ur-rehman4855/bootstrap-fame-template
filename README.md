@@ -6,7 +6,7 @@ It includes modern sections like navbar, hero, about, services, portfolio, prici
 ---
 
 ## 📸 Preview  
-![Fame Template Screenshot](assets/images/fame/preview.png)  
+![Fame Template Screenshot](./assets/images/Fame/preview.png)  
 
 ---
 
