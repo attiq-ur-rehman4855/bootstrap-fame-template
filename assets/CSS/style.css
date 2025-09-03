@@ -1,0 +1,66 @@
+.navBar .navbar-nav a {
+  color: white;
+}
+.navBar .navbar-nav a:hover {
+  cursor: pointer;
+  color: greenyellow;
+}
+.crasuel img {
+  height: 600px;
+}
+.image-section {
+  background-image: url(../images/Fame/gallery-1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  background-attachment: fixed;
+}
+.image-section button {
+  transition: all 0.5s;
+}
+.image-section button:hover {
+  cursor: pointer;
+  color: white;
+  border: none;
+  background: transparent;
+  border: 2px solid red;
+}
+/* image-2 section */
+
+.image-2 {
+  background-image: url(../images/Fame/gallery-3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  position: fixed;
+  background-attachment: fixed;
+}
+/* LatestNews-below */
+.LatestNews-below {
+  /* background-image: url(../images/Fame/gallery-2.jpg); */
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  background-color: rgb(0, 0, 0);
+  opacity: 0.8;
+}
+/* contact */
+.contact {
+  background-image: url(../images/Fame/gallery-3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  position: relative;
+  background-position: center;
+  background-attachment: fixed;
+}
+.contact ul li {
+  list-style: none;
+}
+.image {
+  background-image: url(../images/gallery-3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+  background-attachment: fixed;
+}
